@@ -1,0 +1,9 @@
+node_modules/
+.next/
+logs/
+*.log
+.DS_Store
+.env
+.env.local
+data/payments.db
+golden_analytics/

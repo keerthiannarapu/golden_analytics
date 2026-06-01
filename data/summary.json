@@ -1,0 +1,436 @@
+{
+  "by_fy": [
+    {
+      "fy": 2022,
+      "total": 29535369459.65,
+      "transactions": 451029
+    },
+    {
+      "fy": 2023,
+      "total": 33711812451.38,
+      "transactions": 484824
+    }
+  ],
+  "top_agencies": [
+    {
+      "agency": "Health Care Authority",
+      "total": 28071754707.3
+    },
+    {
+      "agency": "Social and Health Services",
+      "total": 13466617580.39
+    },
+    {
+      "agency": "Transportation",
+      "total": 4065040672.21
+    },
+    {
+      "agency": "Commerce",
+      "total": 3258742444.98
+    },
+    {
+      "agency": "Children, Youth, and Families",
+      "total": 2639976344.59
+    },
+    {
+      "agency": "Health",
+      "total": 2369463504.56
+    },
+    {
+      "agency": "Public Schools",
+      "total": 1626764374.45
+    },
+    {
+      "agency": "Military Department",
+      "total": 915126832.84
+    },
+    {
+      "agency": "Ecology",
+      "total": 906874138.4
+    },
+    {
+      "agency": "Corrections",
+      "total": 855107466.82
+    },
+    {
+      "agency": "Natural Resources",
+      "total": 480662730.92
+    },
+    {
+      "agency": "Enterprise Services",
+      "total": 410112279.43
+    },
+    {
+      "agency": "Recreation and Conservation Office",
+      "total": 360075394.31
+    },
+    {
+      "agency": "Labor and Industries",
+      "total": 342307790.68
+    },
+    {
+      "agency": "Fish and Wildlife",
+      "total": 338001905.7
+    }
+  ],
+  "top_categories": [
+    {
+      "category": "Grants, Benefits & Client Services",
+      "total": 49911140962.16
+    },
+    {
+      "category": "Goods and Services",
+      "total": 7355277513.85
+    },
+    {
+      "category": "Capital Outlays",
+      "total": 3690157617.05
+    },
+    {
+      "category": "Personal Service Contracts",
+      "total": 2030497821.81
+    },
+    {
+      "category": "Travel",
+      "total": 153675241.76
+    },
+    {
+      "category": "Debt Service",
+      "total": 46643523.92
+    },
+    {
+      "category": "Cost Of Goods Sold",
+      "total": 23464479.61
+    },
+    {
+      "category": "Intra-Agency Reimbursements",
+      "total": 20954748.68
+    },
+    {
+      "category": "Interagency Reimbursements",
+      "total": 15370002.19
+    }
+  ],
+  "top_vendors": [
+    {
+      "vendor": "MOLINA HEALTHCARE OF WASHINGTON",
+      "total": 9806781735.15
+    },
+    {
+      "vendor": "UNITED HEALTH CARE OF WASHINGTON",
+      "total": 2765346881.65
+    },
+    {
+      "vendor": "AMERIGROUP WASHINGTON INC",
+      "total": 2741138066.6
+    },
+    {
+      "vendor": "CONSUMER DIRECT CARE NETWORK WAS",
+      "total": 2534449682.06
+    },
+    {
+      "vendor": "COMMUNITY HEALTH PLAN OF WASHING",
+      "total": 2505301809.62
+    },
+    {
+      "vendor": "COORDINATED CARE OF WASHINGTON I",
+      "total": 2211444869.34
+    },
+    {
+      "vendor": "PUBLIC PARTNERSHIPS LLC",
+      "total": 1453189092.52
+    },
+    {
+      "vendor": "US BANK PURCHASING CARD PROGRAM",
+      "total": 477720255.0
+    },
+    {
+      "vendor": "GEOCKO INC",
+      "total": 471073966.90000004
+    },
+    {
+      "vendor": "CLARK CONSTRUCTION LLC",
+      "total": 456668738.08
+    },
+    {
+      "vendor": "PUBLIC CONSULTING GROUP INC",
+      "total": 422560979.40999997
+    },
+    {
+      "vendor": "DCYF",
+      "total": 415888797.14
+    },
+    {
+      "vendor": "MOLINA HEALTHCARE OF WA INC",
+      "total": 388668592.89
+    },
+    {
+      "vendor": "KING CO HOUSING & COMM DEV",
+      "total": 386592435.64
+    },
+    {
+      "vendor": "HARBORVIEW MEDICAL CENTER",
+      "total": 334566107.51
+    },
+    {
+      "vendor": "RES-CARE OF WASHINGTON INC.",
+      "total": 310908307.17
+    },
+    {
+      "vendor": "DES RISK MGMT SELF INSUR CLAIM",
+      "total": 301992469.55
+    },
+    {
+      "vendor": "KING CO PUBLIC HEALTH",
+      "total": 301764308.78000003
+    },
+    {
+      "vendor": "ATG LEGAL SVCS",
+      "total": 286802887.96
+    },
+    {
+      "vendor": "GRAHAM CONTRACTING LTD",
+      "total": 271225103.1
+    }
+  ],
+  "monthly_trends": [
+    {
+      "fy": 2022,
+      "month": 1,
+      "total": 3446473054.66
+    },
+    {
+      "fy": 2022,
+      "month": 2,
+      "total": 1511666571.93
+    },
+    {
+      "fy": 2022,
+      "month": 3,
+      "total": 3168150366.09
+    },
+    {
+      "fy": 2022,
+      "month": 4,
+      "total": 2327239782.44
+    },
+    {
+      "fy": 2022,
+      "month": 5,
+      "total": 1589116217.55
+    },
+    {
+      "fy": 2022,
+      "month": 6,
+      "total": 3155895567.73
+    },
+    {
+      "fy": 2022,
+      "month": 7,
+      "total": 2500740123.95
+    },
+    {
+      "fy": 2022,
+      "month": 8,
+      "total": 2379785813.64
+    },
+    {
+      "fy": 2022,
+      "month": 9,
+      "total": 2577922072.74
+    },
+    {
+      "fy": 2022,
+      "month": 10,
+      "total": 2399425020.0099998
+    },
+    {
+      "fy": 2022,
+      "month": 11,
+      "total": 2468839253.93
+    },
+    {
+      "fy": 2022,
+      "month": 12,
+      "total": 2010115614.98
+    },
+    {
+      "fy": 2023,
+      "month": 13,
+      "total": 3431543877.7000003
+    },
+    {
+      "fy": 2023,
+      "month": 14,
+      "total": 1916108451.93
+    },
+    {
+      "fy": 2023,
+      "month": 15,
+      "total": 3589221861.53
+    },
+    {
+      "fy": 2023,
+      "month": 16,
+      "total": 2643727476.89
+    },
+    {
+      "fy": 2023,
+      "month": 17,
+      "total": 1901393760.1
+    },
+    {
+      "fy": 2023,
+      "month": 18,
+      "total": 3655294602.3
+    },
+    {
+      "fy": 2023,
+      "month": 19,
+      "total": 3028810436.86
+    },
+    {
+      "fy": 2023,
+      "month": 20,
+      "total": 2497958921.13
+    },
+    {
+      "fy": 2023,
+      "month": 21,
+      "total": 2807053314.59
+    },
+    {
+      "fy": 2023,
+      "month": 22,
+      "total": 2524977449.51
+    },
+    {
+      "fy": 2023,
+      "month": 23,
+      "total": 1978473812.75
+    },
+    {
+      "fy": 2023,
+      "month": 24,
+      "total": 3737248486.09
+    }
+  ],
+  "agencies": [
+    "Accountancy",
+    "Actuary",
+    "Administrative Hearings",
+    "Administrative Office of the Courts",
+    "African American Affairs",
+    "Agriculture",
+    "Archaeology & Historic Preservation",
+    "Arts Commission",
+    "Asian Pacific American Affairs",
+    "Attorney General",
+    "Auditor",
+    "Bd of Reg Prof Eng & Land Surveyors",
+    "Bond Retirement and Interest",
+    "Caseload Forecast Council",
+    "Children, Youth, and Families",
+    "Civil Legal Aid",
+    "Columbia River Gorge Commission",
+    "Commerce",
+    "Conservation Commission",
+    "Consolidated Technology Services",
+    "Corrections",
+    "County Road Administration Board",
+    "Court of Appeals",
+    "Criminal Justice Training Cmsn",
+    "Deaf and Hard of Hearing Youth",
+    "Eastern WA State Historical Society",
+    "Ecology",
+    "Economic & Revenue Forecast Council",
+    "Employment Security Department",
+    "Energy Facility Site Eval Council",
+    "Enterprise Services",
+    "Environ & Land Use Hearings Office",
+    "Financial Institutions",
+    "Financial Management",
+    "Fish and Wildlife",
+    "Forensic Investigations Council",
+    "Freight Mobility Strategic Investmt",
+    "Gambling Commission",
+    "Governor",
+    "Health",
+    "Health Care Authority",
+    "Hispanic Affairs",
+    "Historical Society",
+    "Horse Racing Commission",
+    "House of Representatives",
+    "Human Rights Commission",
+    "Independent Investigations",
+    "Indian Affairs",
+    "Industrial Insurance Appeals",
+    "Insurance Commissioner",
+    "Joint Leg Audit & Review Committee",
+    "Joint Legislative Systems Committee",
+    "Joint Transportation Committee",
+    "Judicial Conduct",
+    "LEAP Committee",
+    "LEOFF 2 Retirement Board",
+    "Labor and Industries",
+    "Law Library",
+    "Licensing",
+    "Lieutenant Governor",
+    "Liquor and Cannabis Board",
+    "Lottery Commission",
+    "Military Department",
+    "Minority & Women's Business Enterp",
+    "Natural Resources",
+    "Office of Legislative Support Svcs",
+    "Pilotage Commissioners",
+    "Pollution Liability Insurance Prog",
+    "Public Defense",
+    "Public Disclosure Commission",
+    "Public Employment Relations Cmsn",
+    "Public Schools",
+    "Puget Sound Partnership",
+    "Recreation and Conservation Office",
+    "Redistricting Commission",
+    "Retirement Systems",
+    "Revenue",
+    "Salaries for Elected Officials",
+    "School for the Blind",
+    "Secretary of State",
+    "Senate",
+    "Services for the Blind",
+    "Social and Health Services",
+    "State Investment Board",
+    "State Legislative Labor Relations",
+    "State Parks and Recreation Comm",
+    "State Patrol",
+    "Statute Law Committee",
+    "Student Achievement Council",
+    "Sundry Claims",
+    "Supreme Court",
+    "Tax Appeals",
+    "Traffic Safety Commission",
+    "Transportation",
+    "Transportation Commission",
+    "Transportation Improvement Board",
+    "Treasurer",
+    "Utilities and Transportation Cmsn",
+    "Veterans' Affairs",
+    "Volunteer Firefighters",
+    "Washington State Leadership Board",
+    "Workforce Trng & Educ Coord Board"
+  ],
+  "categories": [
+    "Capital Outlays",
+    "Cost Of Goods Sold",
+    "Debt Service",
+    "Goods and Services",
+    "Grants, Benefits & Client Services",
+    "Interagency Reimbursements",
+    "Intra-Agency Reimbursements",
+    "Personal Service Contracts",
+    "Travel"
+  ],
+  "grand_total": 63247181911.03,
+  "total_transactions": 935853,
+  "unique_vendors": 97519
+}
